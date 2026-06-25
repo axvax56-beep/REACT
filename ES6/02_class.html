@@ -161,9 +161,11 @@
         // 함수에 객체를 전달하여 멤버를 사용할때 많이 활용됨
         showNiceAge(nice); // nice 객체를 전달받아 그 안에 있는 age 값만 출력하는 기능
 
-        function showNiceAge(obj){
-            document.write(obj.age + '<br>');
-        }
+        // function showNiceAge(obj){
+        //     document.write(obj.age + '<br>');
+        // }
+
+        const showNiceAge = obj => document.write(obj.age + '<br>')
 
     </script>
 
