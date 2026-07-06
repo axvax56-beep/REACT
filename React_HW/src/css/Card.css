@@ -1,0 +1,78 @@
+.card{
+
+    background:#ffffff;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+    transition:.2s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.card_icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:28px;
+
+    flex-shrink:0;
+
+}
+
+.card_info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.card_value{
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    color:#222;
+
+}
+
+.card_title{
+
+    color:#777;
+
+    margin-top:5px;
+
+    font-size:14px;
+
+}
